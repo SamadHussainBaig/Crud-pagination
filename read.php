@@ -46,6 +46,7 @@ $totalPages = ceil($totalRow / $limit);
 <body>
 <div class="container mt-5">
   <h2 class="mb-4">Employee Info</h2>
+  <a href="Add.php"><button  class="btn btn-primary mb-3">Add New</button></a>
 
   <!-- 🔎 Search Form -->
   <form class="row g-3 mb-4" method="GET" action="">
